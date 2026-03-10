@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: gestion-oftalmo
+  description: aplicación para la gestión de los usuarios en el departamento de oftalmología
+  annotations:
+    github.com/project-slug: PlataformaObertaCatalunya-NTT/gestion-oftalmo
+spec:
+  owner: corporate

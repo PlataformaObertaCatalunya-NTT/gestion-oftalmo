@@ -1,0 +1,7 @@
+site_name: Mi Servicio
+
+nav:
+  - Inicio: index.md
+
+plugins:
+  - techdocs-core

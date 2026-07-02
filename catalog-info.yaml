@@ -7,4 +7,4 @@ metadata:
     github.com/project-slug: PlataformaObertaCatalunya-NTT/gestion-oftalmo
     backstage.io/techdocs-ref: dir:docs
 spec:
-  owner: corporate
+  owner: group:default/corporate

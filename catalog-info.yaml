@@ -6,5 +6,6 @@ metadata:
   annotations:
     github.com/project-slug: PlataformaObertaCatalunya-NTT/gestion-oftalmo
     backstage.io/techdocs-ref: dir:docs
+    ctti/process-instance-id: c8e2146f-9a37-4b21-b5d8-3f6c90a712ee
 spec:
   owner: group:default/corporate
